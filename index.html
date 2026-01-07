@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Room for Rent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 0;
+        }
+
+```
+    header {
+        background: #2563eb;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .owner {
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 5px;
+    }
+
+    .owner-details {
+        font-size: 16px;
+        margin-top: 10px;
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .photos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+    }
+
+    .photos img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #e5e7eb;
+        margin-top: 30px;
+    }
+</style>
+```
+
+</head>
+<body>
+
+<header>
+    <h1>Room Available for Rent</h1>
+    <div class="owner">Owner: Nilesh Jagtap</div>
+
+```
+<div class="owner-details">
+    💰 Monthly Rent: ₹5000 <br>
+    🔒 Deposit: ₹7000 <br>
+    📞 Contact: 8181818181
+</div>
+```
+
+</header>
+
+<div class="container">
+    <h2>Photos</h2>
+    <div class="photos">
+        <img src="01.jpg" alt="Building Exterior">
+        <img src="03.jpg" alt="Entrance Corridor">
+        <img src="04.jpg" alt="Room View 1">
+        <img src="05.jpg" alt="Room View 2">
+        <img src="06.jpg" alt="Kitchen Area">
+        <img src="07.jpg" alt="Bathroom">
+    </div>
+
+```
+<h2 style="margin-top:30px;">Location</h2>
+<p>
+    📍 <strong>Address:</strong><br>
+    1323/242, More Vasti, Chikhali,<br>
+    Pimpri Chinchwad, Vitthal Nagar,<br>
+    Maharashtra 411062
+</p>
+
+<div style="margin-top:15px;">
+    <iframe
+        src="https://www.google.com/maps?q=1323/242%20More%20Vasti%20Chikhali%20Pimpri%20Chinchwad%20411062&output=embed"
+        width="100%"
+        height="300"
+        style="border:0; border-radius:10px;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+    <p style="margin-top:10px;">
+        🗺️ <a href="https://maps.app.goo.gl/TtT2gMJGh1Pw8rd38" target="_blank">Open location in Google Maps</a>
+    </p>
+</div>
+```
+
+</div>
+
+<footer>
+    © 2026 | Owner: Nilesh Jagtap
+</footer>
+
+</body>
+</html>
